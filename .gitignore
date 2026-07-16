@@ -1,0 +1,9 @@
+.dub/
+*.o
+*.obj
+*.lst
+*.a
+/loanamort
+/loanamort-test-*
+__test__*__
+dub.selections.json

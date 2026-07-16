@@ -1,0 +1,12 @@
+{
+	"name": "loanamort",
+	"description": "A small, dependency-free D library for fixed-rate loan amortization math: monthly payment, full amortization schedule, total interest, remaining balance, and payoff with extra payments.",
+	"homepage": "https://assetloancalculator.com",
+	"authors": [
+		"assetloancalculator"
+	],
+	"license": "MIT",
+	"copyright": "Copyright © 2026, assetloancalculator",
+	"targetType": "library",
+	"dependencies": {}
+}
